@@ -1,1 +1,48 @@
-
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ShipPay Keeper — Privacy Policy</title>
+  <style>
+    body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#eef5ff;color:#111827;line-height:1.65}
+    .wrap{max-width:860px;margin:28px auto;padding:0 18px}
+    .hero{background:linear-gradient(120deg,#0f3fa8,#1282a2);color:#fff;padding:24px 28px;border-radius:18px;display:flex;align-items:center;gap:16px}
+    .badge{width:46px;height:46px;border-radius:12px;background:#10b981;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px}
+    .card{background:#fff;border-radius:16px;padding:28px;margin-top:18px;box-shadow:0 6px 20px rgba(15,23,42,.06)}
+    h1{margin:0;font-size:22px} h2{margin-top:22px;font-size:18px;color:#0f3fa8}
+    .sub{opacity:.9;font-size:14px;margin-top:4px}
+    nav{margin-top:14px;display:flex;gap:12px;flex-wrap:wrap}
+    nav a{color:#0f3fa8;text-decoration:none;font-weight:600;background:#fff;padding:8px 14px;border-radius:999px;font-size:14px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="badge">SK</div>
+      <div>
+        <h1>ShipPay Keeper — Privacy Policy</h1>
+        <div class="sub">Last updated: December 21, 2026 · MarginKeeper Labs</div>
+      </div>
+    </header>
+    <nav>
+      <a href="index.html">Overview</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="support.html">Support &amp; FAQ</a>
+    </nav>
+    <main class="card">
+      <h2>1. Overview</h2>
+      <p>ShipPay Keeper ("the App") provides conditional delivery option and payment method customization rules for e-commerce merchants. This Privacy Policy describes how MarginKeeper Labs handles store data when you install or use the App.</p>
+      <h2>2. Data We Store</h2>
+      <ul>
+        <li><strong>Store Configuration Only:</strong> Store domain and your custom Delivery/Payment rule JSON saved in app-owned store metafields and our encrypted PostgreSQL database.</li>
+        <li><strong>Zero Customer PII Stored:</strong> ShipPay Keeper does <strong>not</strong> collect, store, log, or transmit customer names, emails, street addresses, phone numbers, or payment card numbers to external servers. Checkout rules run ephemerally inside sandboxed native WebAssembly Functions.</li>
+      </ul>
+      <h2>3. Retention &amp; Deletion (GDPR / CCPA)</h2>
+      <p>We never sell or share merchant data with third parties. ShipPay Keeper supports all mandatory privacy compliance webhooks (<code>customers/data_request</code>, <code>customers/redact</code>, and <code>shop/redact</code>). Upon uninstall and receipt of <code>shop/redact</code>, all stored sessions and rule configurations for that store are permanently deleted.</p>
+      <h2>4. Contact</h2>
+      <p>For privacy inquiries or deletion requests, email <a href="mailto:rbe.diego@gmail.com"><strong>rbe.diego@gmail.com</strong></a>.</p>
+    </main>
+  </div>
+</body>
+</html>
